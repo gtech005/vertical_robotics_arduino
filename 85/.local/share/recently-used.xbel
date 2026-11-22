@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/85/Arduino/motor_tests/sketch__motor_test_jun20c" added="2025-06-19T22:27:53Z" modified="2025-06-19T22:27:53Z" visited="2025-06-19T22:27:54Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2025-06-19T22:27:53Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/motor_tests/sketch_roller_jun20a" added="2025-06-20T21:04:35Z" modified="2025-06-20T21:04:35Z" visited="2025-06-20T21:04:35Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2025-06-20T21:04:35Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_jun27a_serialcom" added="2025-06-26T22:44:13Z" modified="2025-06-26T22:44:13Z" visited="2025-06-26T22:44:13Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2025-06-26T22:44:13Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_jul04a" added="2025-07-03T23:33:42Z" modified="2025-07-03T23:33:42Z" visited="2025-07-03T23:33:42Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2025-07-03T23:33:42Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/roller_motor" added="2025-07-05T19:49:53Z" modified="2025-07-05T19:49:53Z" visited="2025-07-05T19:49:54Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2025-07-05T19:49:53Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/dc_replay_test" added="2025-07-06T13:09:47Z" modified="2025-07-06T13:09:47Z" visited="2025-07-06T13:09:48Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2025-07-06T13:09:47Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_jun27a_serialcom/sketch_feb14a_limitswitch.ino" added="2026-02-13T23:05:54Z" modified="2026-02-13T23:05:54Z" visited="2026-02-13T23:05:54Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-02-13T23:05:54Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_feb14b_motors_wid_switch" added="2026-02-14T13:53:48Z" modified="2026-02-14T13:53:48Z" visited="2026-02-14T13:53:48Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-02-14T13:53:48Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_feb14c_stepper_motor_test" added="2026-02-14T22:16:48Z" modified="2026-02-14T22:16:48Z" visited="2026-02-14T22:16:49Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-02-14T22:16:48Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_feb15a_moto_switch_basic" added="2026-02-15T16:00:37Z" modified="2026-02-15T16:00:37Z" visited="2026-02-15T16:00:37Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-02-15T16:00:37Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_mar14a_table_motor_optocoupler" added="2026-03-14T20:48:09Z" modified="2026-03-14T20:48:09Z" visited="2026-03-14T20:48:09Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-03-14T20:48:09Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_mar26a_tool_serial_controlled" added="2026-03-26T21:59:10Z" modified="2026-03-26T21:59:10Z" visited="2026-03-26T21:59:11Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-03-26T21:59:10Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/sketch_apr01a_bts_mtor_driver_test" added="2026-04-01T21:20:09Z" modified="2026-04-01T21:20:09Z" visited="2026-04-01T21:20:10Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-04-01T21:20:09Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/UNO%20R3%20Arduino%20code/ArmCar_4WD_8Servo_UNO/ArmCar_4WD_8Servo_UNO.ino" added="2026-07-05T16:42:41Z" modified="2026-07-05T16:42:41Z" visited="2026-07-05T16:42:42Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-05T16:42:41Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/serial_com/serial_com_test/serial_com_test.ino" added="2026-07-05T16:57:04Z" modified="2026-07-05T16:57:04Z" visited="2026-07-05T16:57:05Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-05T16:57:04Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/UNO%20R3%20Arduino%20code/QGPMakerMotorShield_V5.2/example/ArmCar_2WD/ArmCar_2WD.ino" added="2026-07-05T16:58:48Z" modified="2026-07-05T16:58:48Z" visited="2026-07-05T16:58:48Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-05T16:58:48Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/snap/arduino/current/Arduino/uno_car/motor_test.ino" added="2026-07-12T14:23:44Z" modified="2026-07-12T14:23:44Z" visited="2026-07-12T14:23:44Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-12T14:23:44Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/UNO%20R3%20Arduino%20code/QGPMakerMotorShield_V5.2/Demo_test/DCMotorTest/DCMotorTest.ino" added="2026-07-12T14:25:42Z" modified="2026-07-12T15:35:51Z" visited="2026-07-12T14:25:43Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-12T15:35:51Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/QGPMakerMotorShield_V5.6/arduino/Demo_test/DCMotorTest/DcAllMotorsTest" added="2026-07-12T14:27:40Z" modified="2026-07-12T14:27:40Z" visited="2026-07-12T14:27:40Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-12T14:27:40Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/UNO%20R3%20Arduino%20code/QGPMakerMotorShield_V5.2/example/Mecanum4WD/Mecanum4WD.ino" added="2026-07-12T15:36:29Z" modified="2026-07-12T15:36:29Z" visited="2026-07-12T15:36:29Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-12T15:36:29Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/UNO%20R3%20Arduino%20code/QGPMakerMotorShield_V5.2/example/Mecanum4WD/RC4WD.ino" added="2026-07-12T15:36:50Z" modified="2026-07-12T15:36:50Z" visited="2026-07-12T15:36:51Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-12T15:36:50Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/UNO%20R3%20Arduino%20code/QGPMakerMotorShield_V5.2/example/Mecanum4WD/Mecanum4WD" added="2026-07-12T15:37:41Z" modified="2026-07-12T15:37:41Z" visited="2026-07-12T15:37:41Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-12T15:37:41Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ganesh-perso/vertical_ws/arduino_motor/V3_car_UNO/UNO_controller_Optional_purchase/UNO%20R3%20Arduino%20code/QGPMakerMotorShield_V5.2/example/RC4WD" added="2026-07-12T15:38:10Z" modified="2026-07-12T15:38:10Z" visited="2026-07-12T15:38:10Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="java" exec="&apos;java %u&apos;" modified="2026-07-12T15:38:10Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

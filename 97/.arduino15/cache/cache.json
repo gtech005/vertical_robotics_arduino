@@ -1,0 +1,55 @@
+{
+  "files" : [ {
+    "remoteURL" : "https://downloads.arduino.cc/libraries/library_index.json.gz",
+    "localPath" : "/home/ganesh-perso/snap/arduino/97/.arduino15/cache/downloads.arduino.cc/libraries/library_index.json.gz",
+    "eTag" : "79a95fa99c9042302e6eb71dbceff2ed",
+    "md5" : "MD5:79a95fa99c9042302e6eb71dbceff2ed",
+    "createdAt" : "2026-11-22T19:00:14.842433",
+    "cacheControl" : {
+      "maxAge" : -1,
+      "noCache" : false,
+      "mustRevalidate" : false,
+      "noStore" : false
+    },
+    "expires" : "2026-11-22T19:00:13.842433"
+  }, {
+    "remoteURL" : "https://downloads.arduino.cc/libraries/library_index.json.sig",
+    "localPath" : "/home/ganesh-perso/snap/arduino/97/.arduino15/cache/downloads.arduino.cc/libraries/library_index.json.sig",
+    "eTag" : "ac8522429a2e8351d637e03174b4d34b",
+    "md5" : "MD5:ac8522429a2e8351d637e03174b4d34b",
+    "createdAt" : "2026-11-22T19:00:15.241771",
+    "cacheControl" : {
+      "maxAge" : -1,
+      "noCache" : false,
+      "mustRevalidate" : false,
+      "noStore" : false
+    },
+    "expires" : "2026-11-22T19:00:14.241771"
+  }, {
+    "remoteURL" : "https://downloads.arduino.cc/packages/package_index.json.sig",
+    "localPath" : "/home/ganesh-perso/snap/arduino/97/.arduino15/cache/downloads.arduino.cc/packages/package_index.json.sig",
+    "eTag" : "5e9b4f2c8851edce131d9a606c99794c",
+    "md5" : "MD5:5e9b4f2c8851edce131d9a606c99794c",
+    "createdAt" : "2026-11-22T19:00:14.225336",
+    "cacheControl" : {
+      "maxAge" : -1,
+      "noCache" : false,
+      "mustRevalidate" : false,
+      "noStore" : false
+    },
+    "expires" : "2026-11-22T19:00:13.225336"
+  }, {
+    "remoteURL" : "https://downloads.arduino.cc/packages/package_index.json",
+    "localPath" : "/home/ganesh-perso/snap/arduino/97/.arduino15/cache/downloads.arduino.cc/packages/package_index.json",
+    "eTag" : "585ad16b0faf05de42e9b764c97e0c53",
+    "md5" : "MD5:585ad16b0faf05de42e9b764c97e0c53",
+    "createdAt" : "2026-11-22T19:00:14.069587",
+    "cacheControl" : {
+      "maxAge" : -1,
+      "noCache" : false,
+      "mustRevalidate" : false,
+      "noStore" : false
+    },
+    "expires" : "2026-11-22T19:00:13.069587"
+  } ]
+}
