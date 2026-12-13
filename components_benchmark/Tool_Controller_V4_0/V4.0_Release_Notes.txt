@@ -1,0 +1,47 @@
+TOOL CONTROLLER V4.0 - RELEASE NOTES
+12 December 2026 | Unloaded relay bench test
+
+INSTALLATION
+Extract the ZIP and open Tool_Controller_V4_0/Tool_Controller_V4_0.ino in Arduino IDE.
+Keep V3.0 as a backup. Select your previously working board, processor and port.
+Verify before uploading. Disconnect motor power during upload; physically disconnect
+all trimmer wiring from relay contacts. Use the current-limited lab supply for tests.
+Serial Monitor: 9600 baud, Newline. No wiring changes required.
+
+CONFIGURATION
+D2 STEP, D3 DIR (LOW toward home), D6 ENABLE (HIGH enabled), D8 NO home switch.
+D5 roller PWM, D4 IN1, A5 IN2, D7 relay active HIGH.
+8 mm provisional lead, 1600 pulses/rev, 200 pulses/mm, 0-20 mm working range.
+30 mm home search, 3 mm backoff, 2 mm clearance. PWM default 128.
+Roller timeout 30 seconds from roller start; settling delay 2 seconds.
+GOTO homes automatically only when reference is unknown. HOME always rehomes.
+
+COMMANDS
+HOME | GOTO <mm> | POS | STATUS | PING | HELP
+ROLLER ON | ROLLER OFF | SPEED <1-255>
+TRIMMER ON | TRIMMER OFF (unloaded relay only)
+STOP (software fault) | RESET (clear fault, invalidate position)
+
+VALIDATION
+A: PING; STATUS (IDLE); TRIMMER ON (rejected); HOME; TRIMMER ON (rejected);
+GOTO 15; TRIMMER ON (ERR ROLLER_NOT_RUNNING); STATUS (READY, both OFF).
+B: ROLLER ON; TRIMMER ON; STATUS (HARVESTING); GOTO 10 and HOME (rejected);
+TRIMMER OFF (roller stays ON); ROLLER OFF; wait for ROLLER_SETTLED and actual
+standstill; HOME; STATUS. Keep active sequence within 30 seconds.
+C: GOTO 10; ROLLER ON; TRIMMER ON; ROLLER OFF (both outputs OFF);
+wait for settling and physical standstill; STATUS; TRIMMER ON (rejected); HOME.
+D: GOTO 10; ROLLER ON; TRIMMER ON; STOP (both OFF, FAULT); STATUS;
+TRIMMER ON (ERR RESET_REQUIRED); RESET; wait for settling and actual standstill;
+HOME. Repeat start sequence and wait for 30-second timeout (FAULT ROLLER_TIMEOUT).
+Confirm both outputs OFF, RESET, wait for settling and standstill, then HOME.
+Check actual unloaded relay LED/contact operation, not just serial status.
+
+LIMITATIONS
+NO switch cannot detect a broken wire; search distance does not prevent all collisions.
+Position is commanded step count, not measured feedback. Power loss requires reset/rehome.
+Roller and relay states are commanded states, not measured speed or contact feedback.
+Settling delay is not standstill detection. STOP is not a hardware emergency stop.
+Relay bench flag is not physical isolation. Do not connect the trimmer for these tests.
+Outputs can float during reset. Keep motor power off during boot/upload and use an
+independent means to remove motor power during supervised, unloaded tests.
+No hardware safety validation or actual trimmer integration is claimed.
